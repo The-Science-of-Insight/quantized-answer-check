@@ -1,0 +1,17 @@
+{
+ "repo": "flip-audit",
+ "dist": "soi-flip-audit",
+ "tool": "flip_audit",
+ "version": "0.1.0",
+ "domain": "slm",
+ "study_date": "2026-12-17",
+ "slug": "quantized-answer-flips",
+ "headline": "In simulation, counting changed answers after quantization showed what accuracy hid",
+ "description": "In simulation, counting changed answers after quantization showed what accuracy hid. From a Science of Insight case study.",
+ "topics": [
+  "fine-tuning",
+  "small-language-models",
+  "science-of-insight"
+ ],
+ "case_url": "https://insight.agenticstandardmodel.ai/slm/2026-12-17/case/"
+}

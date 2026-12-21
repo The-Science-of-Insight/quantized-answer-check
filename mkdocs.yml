@@ -1,0 +1,12 @@
+site_name: flip-audit
+site_description: "In simulation, counting changed answers after quantization showed what accuracy hid"
+site_url: https://the-science-of-insight.github.io/flip-audit/
+repo_url: https://github.com/The-Science-of-Insight/flip-audit
+repo_name: The-Science-of-Insight/flip-audit
+theme:
+  name: material
+  features: [content.code.copy]
+markdown_extensions: [admonition, tables, pymdownx.superfences, {toc: {permalink: true}}]
+nav:
+  - Home: index.md
+  - How it was made: method.md
