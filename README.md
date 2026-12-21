@@ -43,6 +43,10 @@ flip-audit --help          # or: python -m flip_audit --help
 | `build_overlap(ref, build_a, build_b)` |
 | `audit(ref, cand, gold=None, ref_margin=None, slices=None, review_budget=0.2, build_b=None, base_slice=None, n_strata=5, boot=400, seed=0)` |
 
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
+
 ## When to trust it
 
 Every result from this tool is scoped to the case study's simulation. The docstring below, copied verbatim from the reviewed code, says when to trust it and when not to.
