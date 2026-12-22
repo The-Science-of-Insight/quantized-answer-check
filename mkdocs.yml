@@ -1,8 +1,8 @@
-site_name: flip-audit
+site_name: quantized-answer-check
 site_description: "In simulation, counting changed answers after quantization showed what accuracy hid"
-site_url: https://the-science-of-insight.github.io/flip-audit/
-repo_url: https://github.com/The-Science-of-Insight/flip-audit
-repo_name: The-Science-of-Insight/flip-audit
+site_url: https://the-science-of-insight.github.io/quantized-answer-check/
+repo_url: https://github.com/The-Science-of-Insight/quantized-answer-check
+repo_name: The-Science-of-Insight/quantized-answer-check
 theme:
   name: material
   features: [content.code.copy]

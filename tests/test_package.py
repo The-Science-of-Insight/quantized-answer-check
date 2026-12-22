@@ -2,23 +2,23 @@
 import subprocess
 import sys
 
-import flip_audit
+import quantized_answer_check
 
 
 def test_imports_from_installed_package():
-    assert "site-packages" in flip_audit.__file__ or "dist-packages" in flip_audit.__file__ or "src" in flip_audit.__file__
+    assert "site-packages" in quantized_answer_check.__file__ or "dist-packages" in quantized_answer_check.__file__ or "src" in quantized_answer_check.__file__
 
 
 def test_docstring_says_when_to_trust_it():
-    doc = (flip_audit.__doc__ or "").lower()
+    doc = (quantized_answer_check.__doc__ or "").lower()
     assert len(doc) > 400 and ("trust" in doc or "when not" in doc)
 
 
 def test_version():
-    assert getattr(flip_audit, "__version__", "0.1.0") == "0.1.0"
+    assert getattr(quantized_answer_check, "__version__", "0.1.0") == "0.1.0"
 
 
 def test_command_line_help():
-    r = subprocess.run([sys.executable, "-m", "flip_audit", "--help"], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-m", "quantized_answer_check", "--help"], capture_output=True, text=True)
     out = (r.stdout + r.stderr).lower()
     assert "usage" in out or "flip_audit" in out

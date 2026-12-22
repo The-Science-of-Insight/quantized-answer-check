@@ -1,7 +1,7 @@
 """Benchmark case for flip_audit: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import flip_audit as tool
+import quantized_answer_check as tool
 
 SIZES = {"small": 200, "large": 5000}
 

@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "soi-flip-audit"
+name = "soi-quantized-answer-check"
 version = "0.1.0"
 description = "In simulation, counting changed answers after quantization showed what accuracy hid. From a Science of Insight case study; tested in simulation."
 readme = "README.md"
@@ -28,19 +28,19 @@ dependencies = ["numpy>=1.24"]
 pandas = ["pandas>=1.5"]
 test = ["pytest>=7", "pytest-xdist>=3", "pandas>=1.5"]
 docs = ["mkdocs-material>=9.5"]
-dev = ["soi-flip-audit[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
+dev = ["soi-quantized-answer-check[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
 
 [project.scripts]
-flip-audit = "flip_audit.__main__:run"
+quantized-answer-check = "quantized_answer_check.__main__:run"
 
 [project.urls]
-Homepage = "https://github.com/The-Science-of-Insight/flip-audit"
-Documentation = "https://the-science-of-insight.github.io/flip-audit/"
+Homepage = "https://github.com/The-Science-of-Insight/quantized-answer-check"
+Documentation = "https://the-science-of-insight.github.io/quantized-answer-check/"
 "Case study" = "https://insight.agenticstandardmodel.ai/slm/2026-12-17/case/"
-Issues = "https://github.com/The-Science-of-Insight/flip-audit/issues"
+Issues = "https://github.com/The-Science-of-Insight/quantized-answer-check/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/flip_audit"]
+packages = ["src/quantized_answer_check"]
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "benchmarks", "docs", "README.md", "LICENSE", "CHANGELOG.md", "mkdocs.yml"]

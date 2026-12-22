@@ -10,7 +10,7 @@ import tempfile
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-import flip_audit as fa  # noqa: E402
+import quantized_answer_check as fa  # noqa: E402
 inv = load_study()  # noqa: E402
 
 SAVED = json.load(open(os.path.join(HERE, "results.json")))["results"]

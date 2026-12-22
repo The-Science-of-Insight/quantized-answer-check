@@ -1,6 +1,8 @@
 {
- "repo": "flip-audit",
- "dist": "soi-flip-audit",
+ "repo": "quantized-answer-check",
+ "dist": "soi-quantized-answer-check",
+ "module": "quantized_answer_check",
+ "old_repo": "flip-audit",
  "tool": "flip_audit",
  "version": "0.1.0",
  "domain": "slm",

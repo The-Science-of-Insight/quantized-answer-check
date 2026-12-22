@@ -1,22 +1,24 @@
-# flip-audit
+# quantized-answer-check
 
-[![CI](https://github.com/The-Science-of-Insight/flip-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/flip-audit/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-flip-audit.svg)](https://pypi.org/project/soi-flip-audit/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/flip-audit/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/quantized-answer-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/quantized-answer-check/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-quantized-answer-check.svg)](https://pypi.org/project/soi-quantized-answer-check/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/quantized-answer-check/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, counting changed answers after quantization showed what accuracy hid.**
 
 flip_audit is a Python tool: given the full-precision and quantized models' answers on the same items, and optionally correct answers, margins, slice labels and a second build, it returns the changed share with an interval, accuracy changes, a margin-ranked review list, slice comparisons and warnings. Use it before serving a quantized or rebuilt model. Tested only in simulation.
 
+In its case study, and in the docstring below, this tool is called `flip_audit`. Import it as `quantized_answer_check`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Small-model fine-tuning case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-17/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/slm/2026-12-17/software/) · [research log](https://insight.agenticstandardmodel.ai/slm/2026-12-17/log/).
+Small-model fine-tuning case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/slm/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/slm/2026-12-17/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/slm/2026-12-17/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/slm/2026-12-17/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-flip-audit
+pip install soi-quantized-answer-check
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import flip_audit
+import quantized_answer_check
 ```
 
 ```bash
-flip-audit --help          # or: python -m flip_audit --help
+quantized-answer-check --help          # or: python -m quantized_answer_check --help
 ```
 
 | Function |
@@ -42,6 +44,10 @@ flip-audit --help          # or: python -m flip_audit --help
 | `standardised_excess(flip_a, m_a, flip_b, m_b, n_strata=5, boot=400, seed=0)` |
 | `build_overlap(ref, build_a, build_b)` |
 | `audit(ref, cand, gold=None, ref_margin=None, slices=None, review_budget=0.2, build_b=None, base_slice=None, n_strata=5, boot=400, seed=0)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -119,7 +125,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/flip-audit/](https://the-science-of-insight.github.io/flip-audit/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/quantized-answer-check/](https://the-science-of-insight.github.io/quantized-answer-check/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 
